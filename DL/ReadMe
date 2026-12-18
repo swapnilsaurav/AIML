@@ -1,0 +1,3 @@
+bold text# Challenge 1 | Heart disease classification with TensorFlow Aarogya Smart Hospital — hands-on lab
+
+Goal: classify historical disease labels, not predict future heart attacks or ICU mortality. Compare logistic regression with a small ANN. This public historical dataset is small and not clinically validated. Allow 20–25 minutes; SHAP is optional.
