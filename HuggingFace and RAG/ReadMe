@@ -1,0 +1,6 @@
+Challenge 3 — Biomedical research assistant with Hugging Face and RAG
+Aarogya Smart Hospital | Hands-on healthcare AI
+
+Goal: retrieve relevant biomedical evidence and generate a short answer for researcher verification. This is a teaching prototype, not a systematic review, clinical advice or validated research tool. PubMedQA is a limited historical corpus, not live PubMed. Generated claims and citations require manual verification.
+
+Workflow: text → embeddings → FAISS retrieval → evidence prompt → FLAN-T5 → source inspection. Compare TF-IDF with semantic retrieval. Use a GPU if available; CPU also works but generation may be slower.
