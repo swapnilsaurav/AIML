@@ -3,3 +3,7 @@ Upload a file and interact through openAI chat
 chatgpt code generation:
 
 build a python code to demonstrate RAG example using OpenAI. Create a UI based application where user can upload a pdf and have a chat to ask questions. Use streamlit for UI and give the code on the screen
+
+Run the file:
+
+streamlit run app.py
