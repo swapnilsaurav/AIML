@@ -1,4 +1,5 @@
 Upload a file and interact through openAI chat
 
-Sample prompts:
-Who is the captain of India cricket team?
+chatgpt code generation:
+
+build a python code to demonstrate RAG example using OpenAI. Create a UI based application where user can upload a pdf and have a chat to ask questions. Use streamlit for UI and give the code on the screen
